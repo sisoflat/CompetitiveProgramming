@@ -1,3 +1,10 @@
+#pragma region Signature
+/*
+username: sisoflat03
+environment: https://github.com/sisoflat/CompetitiveProgramming
+*/
+#pragma endregion Signature
+
 #pragma region Tempate
 #include <bits/stdc++.h>
 using namespace std;
@@ -157,7 +164,6 @@ struct Point{
 using pti = Point<int>;
 using ptll = Point<ll>;
 using ptd = Point<ld>;
-
 
 #pragma endregion Template
 
