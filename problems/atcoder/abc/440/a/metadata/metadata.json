@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc440_a",
+    "provisional": false,
+    "contest": {
+        "id": "abc440",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 440 (Promotion of Engineer Guild Fes)"
+    },
+    "problem": {
+        "index": "A",
+        "title": "Octave",
+        "url": "https://atcoder.jp/contests/abc440/tasks/abc440_a"
+    },
+    "difficulty": {
+        "value": -1018,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

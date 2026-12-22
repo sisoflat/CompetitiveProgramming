@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc423_f",
+    "provisional": false,
+    "contest": {
+        "id": "abc423",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 423"
+    },
+    "problem": {
+        "index": "F",
+        "title": "Loud Cicada",
+        "url": "https://atcoder.jp/contests/abc423/tasks/abc423_f"
+    },
+    "difficulty": {
+        "value": 1691,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc473_f",
+    "provisional": false,
+    "contest": {
+        "id": "abc473",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 473"
+    },
+    "problem": {
+        "index": "F",
+        "title": "A/AB Insertion",
+        "url": "https://atcoder.jp/contests/abc473/tasks/abc473_f"
+    },
+    "difficulty": {
+        "value": 1303,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

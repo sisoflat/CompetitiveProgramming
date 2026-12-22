@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "517230055118b87aaa190aea6e2047a802ef4dc4fe6a9ffc799571ed5c3fc717",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc425_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc425",
+        "series": "abc",
+        "name": "ユニークビジョンプログラミングコンテスト2025 秋（AtCoder Beginner Contest 425）"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Find Permutation 2",
+        "url": "https://atcoder.jp/contests/abc425/tasks/abc425_b"
+    },
+    "difficulty": {
+        "value": -233,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

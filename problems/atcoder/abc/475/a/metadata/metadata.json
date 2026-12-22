@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc475_a",
+    "provisional": false,
+    "contest": {
+        "id": "abc475",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 475"
+    },
+    "problem": {
+        "index": "A",
+        "title": "mnclr",
+        "url": "https://atcoder.jp/contests/abc475/tasks/abc475_a"
+    },
+    "difficulty": {
+        "value": -839,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

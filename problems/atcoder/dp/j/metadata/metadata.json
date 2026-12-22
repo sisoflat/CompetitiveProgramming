@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "dp_j",
+    "provisional": false,
+    "contest": {
+        "id": "dp",
+        "series": "dp",
+        "name": "Educational DP Contest / DP まとめコンテスト"
+    },
+    "problem": {
+        "index": "J",
+        "title": "Sushi",
+        "url": "https://atcoder.jp/contests/dp/tasks/dp_j"
+    },
+    "difficulty": {
+        "value": null,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

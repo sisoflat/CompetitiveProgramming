@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc423_g",
+    "provisional": false,
+    "contest": {
+        "id": "abc423",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 423"
+    },
+    "problem": {
+        "index": "G",
+        "title": "Small Multiple 2",
+        "url": "https://atcoder.jp/contests/abc423/tasks/abc423_g"
+    },
+    "difficulty": {
+        "value": 2625,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

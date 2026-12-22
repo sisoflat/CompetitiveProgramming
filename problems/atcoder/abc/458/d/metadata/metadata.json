@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc458_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc458",
+        "series": "abc",
+        "name": "SMBCプログラミングコンテスト #1（AtCoder Beginner Contest 458）"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Chalkboard Median",
+        "url": "https://atcoder.jp/contests/abc458/tasks/abc458_d"
+    },
+    "difficulty": {
+        "value": 450,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

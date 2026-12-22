@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc437_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc437",
+        "series": "abc",
+        "name": "ユニークビジョンプログラミングコンテスト2025 クリスマス（AtCoder Beginner Contest 437）"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Tombola",
+        "url": "https://atcoder.jp/contests/abc437/tasks/abc437_b"
+    },
+    "difficulty": {
+        "value": -581,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

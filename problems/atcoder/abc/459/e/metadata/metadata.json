@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc459_e",
+    "provisional": false,
+    "contest": {
+        "id": "abc459",
+        "series": "abc",
+        "name": "東京海上日動プログラミングコンテスト2026（AtCoder Beginner Contest 459）"
+    },
+    "problem": {
+        "index": "E",
+        "title": "Select from Subtrees",
+        "url": "https://atcoder.jp/contests/abc459/tasks/abc459_e"
+    },
+    "difficulty": {
+        "value": 1298,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

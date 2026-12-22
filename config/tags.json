@@ -1,0 +1,210 @@
+{
+    "version": 1,
+    "tags": {
+        "algorithm": {
+            "name": "アルゴリズム",
+            "children": {
+                "brute-force": {
+                    "name": "全探索",
+                    "children": {}
+                },
+                "bfs": {
+                    "name": "BFS",
+                    "children": {}
+                },
+                "dfs": {
+                    "name": "DFS",
+                    "children": {}
+                },
+                "binary-search": {
+                    "name": "2分探索",
+                    "children": {}
+                },
+                "two-pointers": {
+                    "name": "尺取り法",
+                    "children": {}
+                },
+                "dp": {
+                    "name": "DP",
+                    "children": {
+                        "bit-dp": {
+                            "name": "bitDP",
+                            "children":{}
+                        }
+                    }
+                },
+                "greedy": {
+                    "name": "貪欲法",
+                    "children": {}
+                },
+                "dijkstra": {
+                    "name": "ダイクストラ法",
+                    "children": {}
+                },
+                "floyd-warshall":{
+                    "name": "ワーシャルフロイド法",
+                    "children": {}
+                },
+                "topological-sort": {
+                    "name": "トポロジカルソート",
+                    "children": {}
+                },
+                "cycle-detection": {
+                    "name": "閉路検出",
+                    "children": {}
+                },
+                "lcp":{
+                    "name": "最長共接頭辞",
+                    "children": {}
+                },
+                "min-max":{
+                    "name": "ミニマックス法",
+                    "children":{}
+                }
+            }
+        },
+        "data-structure": {
+            "name": "データ構造",
+            "children": {
+                "union-find": {
+                    "name": "UnionFind",
+                    "children": {}
+                },
+                "segment-tree": {
+                    "name": "セグ木",
+                    "children": {}
+                },
+                "lazy-segment-tree": {
+                    "name": "遅延セグ木",
+                    "children": {}
+                },
+                "fenwick-tree": {
+                    "name": "フェニック木",
+                    "children": {}
+                }
+            }
+        },
+        "technique": {
+            "name": "テクニック",
+            "children": {
+                "prefix-sum": {
+                    "name": "累積和",
+                    "children": {}
+                },
+                "imos": {
+                    "name": "imos法",
+                    "children": {}
+                },
+                "coordinate-compression": {
+                    "name": "座標圧縮",
+                    "children": {}
+                },
+                "bit-manipulation": {
+                    "name": "ビット操作",
+                    "children": {}
+                },
+                "argument-sort": {
+                    "name": "偏角ソート",
+                    "children": {}
+                },
+                "run-length-encoding": {
+                    "name": "ランレングス圧縮",
+                    "children": {}
+                },
+                "inclusion-exclusion-principle": {
+                    "name": "包除原理",
+                    "children":{}
+                },
+                "doubling": {
+                    "name": "ダブリング",
+                    "children":{}
+                }
+            }
+        },
+        "domain": {
+            "name": "問題分野",
+            "children": {
+                "graph": {
+                    "name": "グラフ",
+                    "children": {
+                        "bipartile-graph": {
+                            "name": "2部グラフ",
+                            "children": {}
+                        }
+                    }
+                },
+                "grid": {
+                    "name": "グリッド",
+                    "children": {}
+                },
+                "math": {
+                    "name": "数学",
+                    "children": {
+                        "combinatorics": {
+                            "name": "組み合わせの数",
+                            "children": {}
+                        },
+                        "modular-arithmetic": {
+                            "name": "合同算術",
+                            "children": {}
+                        }
+                    }
+                },
+                "geometry": {
+                    "name": "幾何",
+                    "children": {}
+                },
+                "lis": {
+                    "name": "LIS",
+                    "children": {}
+                },
+                "interval": {
+                    "name": "区間",
+                    "children": {
+                        "interval-scheduling": {
+                            "name":"区間スケジュール問題",
+                            "childen":{}
+                        }
+                    }
+                },
+                "string": {
+                    "name":"文字列",
+                    "children":{}
+                },
+                "bracket":{
+                    "name":"括弧",
+                    "children":{}
+                },
+                "simulation":{
+                    "name":"シミュレーション",
+                    "children":{}
+                }
+            }
+        },
+        "learning": {
+            "name": "学習・振り返り",
+            "children": {
+                "careless": {
+                    "name": "うっかり",
+                    "children": {}
+                },
+                "assisted": {
+                    "name": "解説",
+                    "children": {}
+                },
+                "postponed": {
+                    "name": "後回し",
+                    "children": {}
+                },
+                "review": {
+                    "name": "要復習",
+                    "children": {}
+                },
+                "library": {
+                    "name": "ライブラリ化",
+                    "children": {}
+                }
+            }
+        }
+    }
+}

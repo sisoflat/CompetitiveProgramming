@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc434_a",
+    "provisional": false,
+    "contest": {
+        "id": "abc434",
+        "series": "abc",
+        "name": "Ｓｋｙ株式会社プログラミングコンテスト2025（AtCoder Beginner Contest 434）"
+    },
+    "problem": {
+        "index": "A",
+        "title": "Balloon Trip",
+        "url": "https://atcoder.jp/contests/abc434/tasks/abc434_a"
+    },
+    "difficulty": {
+        "value": -1206,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

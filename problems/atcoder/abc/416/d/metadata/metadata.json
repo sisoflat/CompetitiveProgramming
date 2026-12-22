@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc416_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc416",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 416"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Match, Mod, Minimize 2",
+        "url": "https://atcoder.jp/contests/abc416/tasks/abc416_d"
+    },
+    "difficulty": {
+        "value": 682,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

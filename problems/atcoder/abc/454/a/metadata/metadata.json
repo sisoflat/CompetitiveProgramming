@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc454_a",
+    "provisional": false,
+    "contest": {
+        "id": "abc454",
+        "series": "abc",
+        "name": "キーサイト・テクノロジープログラミングコンテスト（AtCoder Beginner Contest 454）"
+    },
+    "problem": {
+        "index": "A",
+        "title": "Closed interval",
+        "url": "https://atcoder.jp/contests/abc454/tasks/abc454_a"
+    },
+    "difficulty": {
+        "value": -912,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

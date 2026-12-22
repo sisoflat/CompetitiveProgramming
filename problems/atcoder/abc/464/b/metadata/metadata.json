@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc464_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc464",
+        "series": "abc",
+        "name": "第七回日本最強プログラマー学生選手権～Advance～ -予選- （AtCoder Beginner Contest 464）"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Crop",
+        "url": "https://atcoder.jp/contests/abc464/tasks/abc464_b"
+    },
+    "difficulty": {
+        "value": -142,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

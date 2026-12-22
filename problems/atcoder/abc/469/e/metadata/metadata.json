@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc469_e",
+    "provisional": false,
+    "contest": {
+        "id": "abc469",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 469"
+    },
+    "problem": {
+        "index": "E",
+        "title": "Pro Exam Eligibility",
+        "url": "https://atcoder.jp/contests/abc469/tasks/abc469_e"
+    },
+    "difficulty": {
+        "value": 1566,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

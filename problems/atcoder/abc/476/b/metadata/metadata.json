@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc476_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc476",
+        "series": "abc",
+        "name": "JIJプログラミングコンテスト 2026（AtCoder Beginner Contest 476）"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Wild Card",
+        "url": "https://atcoder.jp/contests/abc476/tasks/abc476_b"
+    },
+    "difficulty": {
+        "value": -664,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

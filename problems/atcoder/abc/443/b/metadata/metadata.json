@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc443_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc443",
+        "series": "abc",
+        "name": "デンソークリエイトプログラミングコンテスト2026（AtCoder Beginner Contest 443）"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Setsubun",
+        "url": "https://atcoder.jp/contests/abc443/tasks/abc443_b"
+    },
+    "difficulty": {
+        "value": -657,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

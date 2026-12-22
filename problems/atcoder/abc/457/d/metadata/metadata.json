@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc457_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc457",
+        "series": "abc",
+        "name": "Polaris.AI プログラミングコンテスト 2026（AtCoder Beginner Contest 457）"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Raise Minimum",
+        "url": "https://atcoder.jp/contests/abc457/tasks/abc457_d"
+    },
+    "difficulty": {
+        "value": 677,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

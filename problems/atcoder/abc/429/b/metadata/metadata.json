@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "517230055118b87aaa190aea6e2047a802ef4dc4fe6a9ffc799571ed5c3fc717",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc429_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc429",
+        "series": "abc",
+        "name": "Polaris.AI プログラミングコンテスト 2025（AtCoder Beginner Contest 429）"
+    },
+    "problem": {
+        "index": "B",
+        "title": "N - 1",
+        "url": "https://atcoder.jp/contests/abc429/tasks/abc429_b"
+    },
+    "difficulty": {
+        "value": -725,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

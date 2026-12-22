@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "517230055118b87aaa190aea6e2047a802ef4dc4fe6a9ffc799571ed5c3fc717",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc428_c",
+    "provisional": false,
+    "contest": {
+        "id": "abc428",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 428（Promotion of AtCoderJobs）"
+    },
+    "problem": {
+        "index": "C",
+        "title": "Brackets Stack Query",
+        "url": "https://atcoder.jp/contests/abc428/tasks/abc428_c"
+    },
+    "difficulty": {
+        "value": 483,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

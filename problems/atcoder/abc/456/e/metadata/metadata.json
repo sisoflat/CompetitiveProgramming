@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc456_e",
+    "provisional": false,
+    "contest": {
+        "id": "abc456",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 456（Promotion of AtCoder Career Design DAY）"
+    },
+    "problem": {
+        "index": "E",
+        "title": "Endless Holidays",
+        "url": "https://atcoder.jp/contests/abc456/tasks/abc456_e"
+    },
+    "difficulty": {
+        "value": 1214,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

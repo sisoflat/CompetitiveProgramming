@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc124_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc124",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 124"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Handstand",
+        "url": "https://atcoder.jp/contests/abc124/tasks/abc124_d"
+    },
+    "difficulty": {
+        "value": 1138,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

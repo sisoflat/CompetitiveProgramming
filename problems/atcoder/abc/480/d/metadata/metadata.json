@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc480_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc480",
+        "series": "abc",
+        "name": "AtCoder Talent Quest 〜 今から28卒には脱出してもらいます〜予選 #2（AtCoder Beginner Contest 480）"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Concatenation of Prefixes",
+        "url": "https://atcoder.jp/contests/abc480/tasks/abc480_d"
+    },
+    "difficulty": {
+        "value": 864,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

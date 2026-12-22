@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc481_e",
+    "provisional": false,
+    "contest": {
+        "id": "abc481",
+        "series": "abc",
+        "name": "SMBCプログラミングコンテスト #2（AtCoder Beginner Contest 481）"
+    },
+    "problem": {
+        "index": "E",
+        "title": "Most Brilliant Starry Sky",
+        "url": "https://atcoder.jp/contests/abc481/tasks/abc481_e"
+    },
+    "difficulty": {
+        "value": 1326,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

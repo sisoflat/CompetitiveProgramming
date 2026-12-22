@@ -1,0 +1,2 @@
+{"id": "80205099", "submitted_at": "2026-10-20T05:36:33+09:00", "verdict": "AC", "language": "C++23 (GCC 15.2.0)", "time_ms": 1, "memory_bytes": null}
+{"id": "80205441", "submitted_at": "2026-10-20T07:34:18+09:00", "verdict": "WA", "language": "C++23 (GCC 15.2.0)", "time_ms": 1, "memory_bytes": null}

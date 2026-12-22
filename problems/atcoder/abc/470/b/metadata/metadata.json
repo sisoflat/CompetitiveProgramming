@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc470_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc470",
+        "series": "abc",
+        "name": "JPRSプログラミングコンテスト2026#2 （AtCoder Beginner Contest 470）"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Monocolor",
+        "url": "https://atcoder.jp/contests/abc470/tasks/abc470_b"
+    },
+    "difficulty": {
+        "value": -649,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

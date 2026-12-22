@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc432_c",
+    "provisional": false,
+    "contest": {
+        "id": "abc432",
+        "series": "abc",
+        "name": "オムロンプログラミングコンテスト2025 #2（AtCoder Beginner Contest 432）"
+    },
+    "problem": {
+        "index": "C",
+        "title": "Candy Tribulation",
+        "url": "https://atcoder.jp/contests/abc432/tasks/abc432_c"
+    },
+    "difficulty": {
+        "value": 654,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc463_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc463",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 463"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Maximize the Gap",
+        "url": "https://atcoder.jp/contests/abc463/tasks/abc463_d"
+    },
+    "difficulty": {
+        "value": 838,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

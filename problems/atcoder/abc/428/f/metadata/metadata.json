@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "517230055118b87aaa190aea6e2047a802ef4dc4fe6a9ffc799571ed5c3fc717",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc428_f",
+    "provisional": false,
+    "contest": {
+        "id": "abc428",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 428（Promotion of AtCoderJobs）"
+    },
+    "problem": {
+        "index": "F",
+        "title": "Pyramid Alignment",
+        "url": "https://atcoder.jp/contests/abc428/tasks/abc428_f"
+    },
+    "difficulty": {
+        "value": 2073,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

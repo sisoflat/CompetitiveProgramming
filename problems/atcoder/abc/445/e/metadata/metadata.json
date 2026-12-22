@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc445_e",
+    "provisional": false,
+    "contest": {
+        "id": "abc445",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 445"
+    },
+    "problem": {
+        "index": "E",
+        "title": "Many LCMs",
+        "url": "https://atcoder.jp/contests/abc445/tasks/abc445_e"
+    },
+    "difficulty": {
+        "value": 1337,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

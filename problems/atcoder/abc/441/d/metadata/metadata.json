@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc441_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc441",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 441 (Promotion of Engineer Guild Fes)"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Paid Walk",
+        "url": "https://atcoder.jp/contests/abc441/tasks/abc441_d"
+    },
+    "difficulty": {
+        "value": 732,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

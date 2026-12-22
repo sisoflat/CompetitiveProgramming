@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "517230055118b87aaa190aea6e2047a802ef4dc4fe6a9ffc799571ed5c3fc717",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc427_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc427",
+        "series": "abc",
+        "name": "パナソニックグループ プログラミングコンテスト2025（AtCoder Beginner Contest 427）"
+    },
+    "problem": {
+        "index": "D",
+        "title": "The Simple Game",
+        "url": "https://atcoder.jp/contests/abc427/tasks/abc427_d"
+    },
+    "difficulty": {
+        "value": 981,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

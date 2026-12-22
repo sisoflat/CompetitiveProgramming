@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "typical90_b",
+    "provisional": false,
+    "contest": {
+        "id": "typical90",
+        "series": "typical90",
+        "name": "競プロ典型 90 問"
+    },
+    "problem": {
+        "index": "002",
+        "title": "Encyclopedia of Parentheses（★3）",
+        "url": "https://atcoder.jp/contests/typical90/tasks/typical90_b"
+    },
+    "difficulty": {
+        "value": null,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

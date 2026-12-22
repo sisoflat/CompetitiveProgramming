@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc487_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc487",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 487"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Two stamps",
+        "url": "https://atcoder.jp/contests/abc487/tasks/abc487_d"
+    },
+    "difficulty": {
+        "value": null,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

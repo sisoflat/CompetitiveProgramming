@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc474_a",
+    "provisional": false,
+    "contest": {
+        "id": "abc474",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 474"
+    },
+    "problem": {
+        "index": "A",
+        "title": "Not X",
+        "url": "https://atcoder.jp/contests/abc474/tasks/abc474_a"
+    },
+    "difficulty": {
+        "value": -923,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

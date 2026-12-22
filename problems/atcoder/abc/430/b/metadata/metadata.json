@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "517230055118b87aaa190aea6e2047a802ef4dc4fe6a9ffc799571ed5c3fc717",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc430_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc430",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 430"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Count Subgrid",
+        "url": "https://atcoder.jp/contests/abc430/tasks/abc430_b"
+    },
+    "difficulty": {
+        "value": -16,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

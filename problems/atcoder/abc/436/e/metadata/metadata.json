@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc436_e",
+    "provisional": false,
+    "contest": {
+        "id": "abc436",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 436"
+    },
+    "problem": {
+        "index": "E",
+        "title": "Minimum Swap",
+        "url": "https://atcoder.jp/contests/abc436/tasks/abc436_e"
+    },
+    "difficulty": {
+        "value": 958,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

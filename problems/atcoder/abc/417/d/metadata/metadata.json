@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc417_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc417",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 417"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Takahashi's Expectation",
+        "url": "https://atcoder.jp/contests/abc417/tasks/abc417_d"
+    },
+    "difficulty": {
+        "value": 1230,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc460_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc460",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 460"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Two Rings",
+        "url": "https://atcoder.jp/contests/abc460/tasks/abc460_b"
+    },
+    "difficulty": {
+        "value": -56,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

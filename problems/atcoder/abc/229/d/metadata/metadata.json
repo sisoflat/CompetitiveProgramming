@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc229_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc229",
+        "series": "abc",
+        "name": "NECプログラミングコンテスト2021(AtCoder Beginner Contest 229)"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Longest X",
+        "url": "https://atcoder.jp/contests/abc229/tasks/abc229_d"
+    },
+    "difficulty": {
+        "value": 745,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

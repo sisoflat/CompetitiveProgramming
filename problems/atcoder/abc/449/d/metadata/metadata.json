@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc449_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc449",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 449"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Make Target 2",
+        "url": "https://atcoder.jp/contests/abc449/tasks/abc449_d"
+    },
+    "difficulty": {
+        "value": 927,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc455_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc455",
+        "series": "abc",
+        "name": "Ｓｋｙ株式会社プログラミングコンテスト2026（AtCoder Beginner Contest 455）"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Card Pile Query",
+        "url": "https://atcoder.jp/contests/abc455/tasks/abc455_d"
+    },
+    "difficulty": {
+        "value": 796,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

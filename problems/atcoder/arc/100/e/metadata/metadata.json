@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "arc100_c",
+    "provisional": false,
+    "contest": {
+        "id": "arc100",
+        "series": "arc",
+        "name": "AtCoder Regular Contest 100"
+    },
+    "problem": {
+        "index": "E",
+        "title": "Or Plus Max",
+        "url": "https://atcoder.jp/contests/arc100/tasks/arc100_c"
+    },
+    "difficulty": {
+        "value": 2111,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}

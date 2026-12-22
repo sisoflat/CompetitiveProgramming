@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc419_b",
+    "provisional": false,
+    "contest": {
+        "id": "abc419",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 419"
+    },
+    "problem": {
+        "index": "B",
+        "title": "Get Min",
+        "url": "https://atcoder.jp/contests/abc419/tasks/abc419_b"
+    },
+    "difficulty": {
+        "value": -624,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

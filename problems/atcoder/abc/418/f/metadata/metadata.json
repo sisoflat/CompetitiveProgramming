@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc418_f",
+    "provisional": false,
+    "contest": {
+        "id": "abc418",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 418"
+    },
+    "problem": {
+        "index": "F",
+        "title": "We're teapots",
+        "url": "https://atcoder.jp/contests/abc418/tasks/abc418_f"
+    },
+    "difficulty": {
+        "value": 2496,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

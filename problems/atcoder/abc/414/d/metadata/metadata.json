@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc414_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc414",
+        "series": "abc",
+        "name": "ミラティブ プログラミングコンテスト2025（AtCoder Beginner Contest 414）"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Transmission Mission",
+        "url": "https://atcoder.jp/contests/abc414/tasks/abc414_d"
+    },
+    "difficulty": {
+        "value": 841,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

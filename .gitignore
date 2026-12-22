@@ -1,0 +1,27 @@
+# Compiled binaries
+.build/
+a.out
+*.o
+*.out
+
+# Debug output
+io/out.txt
+
+# Cache
+.cache/
+.backup/
+
+__pycache__/
+*.py[cod]
+
+# Backup files
+*.bak
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Editor / OS
+.vscode/
+.DS_Store

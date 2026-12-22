@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "517230055118b87aaa190aea6e2047a802ef4dc4fe6a9ffc799571ed5c3fc717",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc426_d",
+    "provisional": false,
+    "contest": {
+        "id": "abc426",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 426"
+    },
+    "problem": {
+        "index": "D",
+        "title": "Pop and Insert",
+        "url": "https://atcoder.jp/contests/abc426/tasks/abc426_d"
+    },
+    "difficulty": {
+        "value": 886,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

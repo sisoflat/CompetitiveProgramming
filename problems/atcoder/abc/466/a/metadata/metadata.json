@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc466_a",
+    "provisional": false,
+    "contest": {
+        "id": "abc466",
+        "series": "abc",
+        "name": "AtCoder Beginner Contest 466"
+    },
+    "problem": {
+        "index": "A",
+        "title": "Compromise",
+        "url": "https://atcoder.jp/contests/abc466/tasks/abc466_a"
+    },
+    "difficulty": {
+        "value": -891,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    },
+    "notes_template_hash": "734a15210debaca5478fa31f2a264a1c0579e571fa740c0c9a5d122794fc5ff3"
+}
