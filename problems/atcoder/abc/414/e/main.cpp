@@ -156,12 +156,24 @@ using ptd = Point<ld>;
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
-
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint998244353;
+const int M = 998244353;
 //////////////////////////////////////////////////
 void solve(){
+  ll N; cin >> N;
 
+  mint ans = 0;
+  mint mN = (N % M);
+  ans += (mN + 1) * (mN - 1);
+  ans -= mN * (mN + 1) / 2 - 1;
+
+  reps(b, 2, sqrt(N) + 1)ans -= (ll)(N / b) % M;
+  for(int k = floor(N / (int)(sqrt(N) + 1)); k >= 1; k--)
+    ans -= (mint)k * ((N / k + 1) - (N / (k + 1) + 1));
+
+  cout << ans.val();
   return;
 }
 

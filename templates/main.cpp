@@ -57,7 +57,7 @@ template<typename T> inline void print_vec(const vector<T>& v, bool split_line =
   rep(i, v.size()){
     cout << v[i];
     if(split_line || i == v.size() - 1)cout << el;
-    else spa;
+    else cout << spa;
   }
 }
 inline void print_ld(ld x, int precision = 10){ printf("%.*Lf\n", precision, x); return; }

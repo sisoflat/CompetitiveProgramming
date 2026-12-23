@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc413_g",
+    "provisional": false,
+    "contest": {
+        "id": "abc413",
+        "series": "abc",
+        "name": "Denso Create Programming Contest 2025（AtCoder Beginner Contest 413）"
+    },
+    "problem": {
+        "index": "G",
+        "title": "Big Banned Grid",
+        "url": "https://atcoder.jp/contests/abc413/tasks/abc413_g"
+    },
+    "difficulty": {
+        "value": 1723,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

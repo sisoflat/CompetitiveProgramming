@@ -157,11 +157,29 @@ using ptd = Point<ld>;
 #pragma endregion Template
 
 //#include <atcoder/all>
-//using namespace atcoder;
+// using namespace atcoder;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N, M; cin >> N >> M;
+  vll X(N); rep(i, N)cin >> X[i];
+  sort(all(X));
 
+  using pli = pair<ll, int>;
+  vector<pli>diff(N - 1);
+  rep(i, N - 1)diff[i] = {X[i + 1] - X[i],i};
+  sort(all(diff), greater<pli>());
+
+  vi sep;
+  rep(i, M - 1)sep.emplace_back(diff[i].second);
+  sort(all(sep));
+
+  ll ans = 0;
+  int l = 0;
+  rep(i, sep.size())ans += X[sep[i]] - X[l], l = sep[i] + 1;
+  ans += X[N - 1] - X[l];
+
+  cout << ans;
   return;
 }
 
