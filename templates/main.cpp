@@ -26,12 +26,12 @@ using vpii = vector<pii>;
 using pll = pair<ll, ll>;
 using vpll = vector<pll>;
 
-#define rep(i, a, n) for(ll i = (a); i < (ll)(n); i++)
-#define rep(i, n) rep(i, 0, n)
-#define repr(i, a, n) for(ll i = (ll)(n) - 1; i >= (ll)(a); i--)
-#define repr(i, n) repr(i, 0, n)
-#define REP(i, n) rep(i, 1, (n)+1)
-#define REPR(i, n) repr(i,1,(n)+1)
+#define reps(i, a, n) for(ll i = (a); i < (ll)(n); i++)
+#define rep(i, n) reps(i, 0, n)
+#define repsr(i, a, n) for(ll i = (ll)(n) - 1; i >= (ll)(a); i--)
+#define repr(i, n) repsr(i, 0, n)
+#define REP(i, n) reps(i, 1, (n)+1)
+#define REPR(i, n) repsr(i,1,(n)+1)
 #define all(obj) obj.begin(), obj.end()
 #define allr(obj) obj.rbegin(), obj.rend()
 #define el '\n'
