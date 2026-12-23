@@ -26,11 +26,12 @@ using vpii = vector<pii>;
 using pll = pair<ll, ll>;
 using vpll = vector<pll>;
 
-#define reps(i, a, n) for(int i = a; i < (int)(n); i++)
-#define rep(i, n) reps(i, 0, n)
-#define repr(i, n) for(int i = (int)n - 1; i >= 0; i--)
-#define REP(i, n) reps(i, 1, n+1)
-#define REPR(i, n) for(int i = (int)n; i >= 1; i--)
+#define rep(i, a, n) for(ll i = (a); i < (ll)(n); i++)
+#define rep(i, n) rep(i, 0, n)
+#define repr(i, a, n) for(ll i = (ll)(n) - 1; i >= (ll)(a); i--)
+#define repr(i, n) repr(i, 0, n)
+#define REP(i, n) rep(i, 1, (n)+1)
+#define REPR(i, n) repr(i,1,(n)+1)
 #define all(obj) obj.begin(), obj.end()
 #define allr(obj) obj.rbegin(), obj.rend()
 #define el '\n'
@@ -133,6 +134,36 @@ template<typename T> inline bool is_pal(const T& A){
 inline vi separate_digit(ll n){ return change_base(n, 10); }
 
 inline vi mkidx(int n){ assert(n >= 0); vi idx(n); iota(all(idx), 0); return idx; }
+
+template <class RandomIt>
+inline void rotate_disjoint(RandomIt first1, RandomIt last1, RandomIt first2, RandomIt last2){
+  auto n1 = last1 - first1; auto n2 = last2 - first2;
+  if(n1 <= n2){
+    auto mid2 = swap_ranges(first1, last1, first2);
+    rotate(first2, mid2, last2);
+  }
+  else{
+    auto mid1 = last1 - n2;
+    swap_ranges(mid1, last1, first2);
+    rotate(first1, mid1, last1);
+  }
+}
+template <class RandomIt>
+inline bool next_combination(RandomIt first, RandomIt mid, RandomIt last){
+  if(first == mid || mid == last)
+    return false;
+
+  auto left = lower_bound(first, mid, *(last - 1));
+  if(left == first){
+    rotate(first, mid, last);
+    return false;
+  }
+  --left;
+  auto right = upper_bound(mid, last, *left);
+  iter_swap(left, right);
+  rotate_disjoint(next(left), mid, next(right), last);
+  return true;
+}
 
 template<typename T>
 struct Point{
