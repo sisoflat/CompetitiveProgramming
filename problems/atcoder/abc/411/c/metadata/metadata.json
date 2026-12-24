@@ -1,0 +1,25 @@
+{
+    "notes_template_hash": "e4e6e8aa9a96f47e2caea2b38cb060164e7a819d7ce7e429883e7d3f99f28238",
+    "version": 1,
+    "source": "atcoder",
+    "id": "abc411_c",
+    "provisional": false,
+    "contest": {
+        "id": "abc411",
+        "series": "abc",
+        "name": "ユニークビジョンプログラミングコンテスト2025 夏（AtCoder Beginner Contest 411）"
+    },
+    "problem": {
+        "index": "C",
+        "title": "Black Intervals",
+        "url": "https://atcoder.jp/contests/abc411/tasks/abc411_c"
+    },
+    "difficulty": {
+        "value": 185,
+        "source": "atcoder-problems"
+    },
+    "tags": {
+        "official": [],
+        "external": []
+    }
+}

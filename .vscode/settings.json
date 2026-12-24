@@ -1,0 +1,21 @@
+{
+    "C_Cpp.default.cppStandard": "gnu++23",
+    "C_Cpp.default.compilerPath": "/usr/bin/g++",
+
+    "editor.suggest.showSnippets": true,
+    "editor.snippetSuggestions": "inline",
+    "[markdown]": {
+        "editor.quickSuggestions": {
+            "other": true,
+            "comments": false,
+            "strings": true
+        }
+    },
+    "[yaml]": {
+        "editor.quickSuggestions": {
+            "other": true,
+            "comments": true,
+            "strings": true
+        }
+    }
+}

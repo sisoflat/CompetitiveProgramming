@@ -22,5 +22,4 @@ __pycache__/
 *.swo
 
 # Editor / OS
-.vscode/
 .DS_Store

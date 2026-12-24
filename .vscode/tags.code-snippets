@@ -1,0 +1,394 @@
+{
+    "CPA Tag: algorithm": {
+        "scope": "yaml",
+        "prefix": "algorithm",
+        "body": [
+            "algorithm"
+        ],
+        "description": "Tag: アルゴリズム (algorithm)"
+    },
+    "CPA Tag: brute-force": {
+        "scope": "yaml",
+        "prefix": "brute-force",
+        "body": [
+            "brute-force"
+        ],
+        "description": "Tag: アルゴリズム / 全探索 (brute-force)"
+    },
+    "CPA Tag: bfs": {
+        "scope": "yaml",
+        "prefix": "bfs",
+        "body": [
+            "bfs"
+        ],
+        "description": "Tag: アルゴリズム / BFS (bfs)"
+    },
+    "CPA Tag: dfs": {
+        "scope": "yaml",
+        "prefix": "dfs",
+        "body": [
+            "dfs"
+        ],
+        "description": "Tag: アルゴリズム / DFS (dfs)"
+    },
+    "CPA Tag: binary-search": {
+        "scope": "yaml",
+        "prefix": "binary-search",
+        "body": [
+            "binary-search"
+        ],
+        "description": "Tag: アルゴリズム / 2分探索 (binary-search)"
+    },
+    "CPA Tag: two-pointers": {
+        "scope": "yaml",
+        "prefix": "two-pointers",
+        "body": [
+            "two-pointers"
+        ],
+        "description": "Tag: アルゴリズム / 尺取り法 (two-pointers)"
+    },
+    "CPA Tag: dp": {
+        "scope": "yaml",
+        "prefix": "dp",
+        "body": [
+            "dp"
+        ],
+        "description": "Tag: アルゴリズム / DP (dp)"
+    },
+    "CPA Tag: bit-dp": {
+        "scope": "yaml",
+        "prefix": "bit-dp",
+        "body": [
+            "bit-dp"
+        ],
+        "description": "Tag: アルゴリズム / DP / bitDP (bit-dp)"
+    },
+    "CPA Tag: greedy": {
+        "scope": "yaml",
+        "prefix": "greedy",
+        "body": [
+            "greedy"
+        ],
+        "description": "Tag: アルゴリズム / 貪欲法 (greedy)"
+    },
+    "CPA Tag: dijkstra": {
+        "scope": "yaml",
+        "prefix": "dijkstra",
+        "body": [
+            "dijkstra"
+        ],
+        "description": "Tag: アルゴリズム / ダイクストラ法 (dijkstra)"
+    },
+    "CPA Tag: floyd-warshall": {
+        "scope": "yaml",
+        "prefix": "floyd-warshall",
+        "body": [
+            "floyd-warshall"
+        ],
+        "description": "Tag: アルゴリズム / ワーシャルフロイド法 (floyd-warshall)"
+    },
+    "CPA Tag: topological-sort": {
+        "scope": "yaml",
+        "prefix": "topological-sort",
+        "body": [
+            "topological-sort"
+        ],
+        "description": "Tag: アルゴリズム / トポロジカルソート (topological-sort)"
+    },
+    "CPA Tag: cycle-detection": {
+        "scope": "yaml",
+        "prefix": "cycle-detection",
+        "body": [
+            "cycle-detection"
+        ],
+        "description": "Tag: アルゴリズム / 閉路検出 (cycle-detection)"
+    },
+    "CPA Tag: lcp": {
+        "scope": "yaml",
+        "prefix": "lcp",
+        "body": [
+            "lcp"
+        ],
+        "description": "Tag: アルゴリズム / 最長共接頭辞 (lcp)"
+    },
+    "CPA Tag: min-max": {
+        "scope": "yaml",
+        "prefix": "min-max",
+        "body": [
+            "min-max"
+        ],
+        "description": "Tag: アルゴリズム / ミニマックス法 (min-max)"
+    },
+    "CPA Tag: data-structure": {
+        "scope": "yaml",
+        "prefix": "data-structure",
+        "body": [
+            "data-structure"
+        ],
+        "description": "Tag: データ構造 (data-structure)"
+    },
+    "CPA Tag: union-find": {
+        "scope": "yaml",
+        "prefix": "union-find",
+        "body": [
+            "union-find"
+        ],
+        "description": "Tag: データ構造 / UnionFind (union-find)"
+    },
+    "CPA Tag: segment-tree": {
+        "scope": "yaml",
+        "prefix": "segment-tree",
+        "body": [
+            "segment-tree"
+        ],
+        "description": "Tag: データ構造 / セグ木 (segment-tree)"
+    },
+    "CPA Tag: lazy-segment-tree": {
+        "scope": "yaml",
+        "prefix": "lazy-segment-tree",
+        "body": [
+            "lazy-segment-tree"
+        ],
+        "description": "Tag: データ構造 / 遅延セグ木 (lazy-segment-tree)"
+    },
+    "CPA Tag: fenwick-tree": {
+        "scope": "yaml",
+        "prefix": "fenwick-tree",
+        "body": [
+            "fenwick-tree"
+        ],
+        "description": "Tag: データ構造 / フェニック木 (fenwick-tree)"
+    },
+    "CPA Tag: technique": {
+        "scope": "yaml",
+        "prefix": "technique",
+        "body": [
+            "technique"
+        ],
+        "description": "Tag: テクニック (technique)"
+    },
+    "CPA Tag: prefix-sum": {
+        "scope": "yaml",
+        "prefix": "prefix-sum",
+        "body": [
+            "prefix-sum"
+        ],
+        "description": "Tag: テクニック / 累積和 (prefix-sum)"
+    },
+    "CPA Tag: imos": {
+        "scope": "yaml",
+        "prefix": "imos",
+        "body": [
+            "imos"
+        ],
+        "description": "Tag: テクニック / imos法 (imos)"
+    },
+    "CPA Tag: coordinate-compression": {
+        "scope": "yaml",
+        "prefix": "coordinate-compression",
+        "body": [
+            "coordinate-compression"
+        ],
+        "description": "Tag: テクニック / 座標圧縮 (coordinate-compression)"
+    },
+    "CPA Tag: bit-manipulation": {
+        "scope": "yaml",
+        "prefix": "bit-manipulation",
+        "body": [
+            "bit-manipulation"
+        ],
+        "description": "Tag: テクニック / ビット操作 (bit-manipulation)"
+    },
+    "CPA Tag: argument-sort": {
+        "scope": "yaml",
+        "prefix": "argument-sort",
+        "body": [
+            "argument-sort"
+        ],
+        "description": "Tag: テクニック / 偏角ソート (argument-sort)"
+    },
+    "CPA Tag: run-length-encoding": {
+        "scope": "yaml",
+        "prefix": "run-length-encoding",
+        "body": [
+            "run-length-encoding"
+        ],
+        "description": "Tag: テクニック / ランレングス圧縮 (run-length-encoding)"
+    },
+    "CPA Tag: inclusion-exclusion-principle": {
+        "scope": "yaml",
+        "prefix": "inclusion-exclusion-principle",
+        "body": [
+            "inclusion-exclusion-principle"
+        ],
+        "description": "Tag: テクニック / 包除原理 (inclusion-exclusion-principle)"
+    },
+    "CPA Tag: doubling": {
+        "scope": "yaml",
+        "prefix": "doubling",
+        "body": [
+            "doubling"
+        ],
+        "description": "Tag: テクニック / ダブリング (doubling)"
+    },
+    "CPA Tag: domain": {
+        "scope": "yaml",
+        "prefix": "domain",
+        "body": [
+            "domain"
+        ],
+        "description": "Tag: 問題分野 (domain)"
+    },
+    "CPA Tag: graph": {
+        "scope": "yaml",
+        "prefix": "graph",
+        "body": [
+            "graph"
+        ],
+        "description": "Tag: 問題分野 / グラフ (graph)"
+    },
+    "CPA Tag: bipartile-graph": {
+        "scope": "yaml",
+        "prefix": "bipartile-graph",
+        "body": [
+            "bipartile-graph"
+        ],
+        "description": "Tag: 問題分野 / グラフ / 2部グラフ (bipartile-graph)"
+    },
+    "CPA Tag: grid": {
+        "scope": "yaml",
+        "prefix": "grid",
+        "body": [
+            "grid"
+        ],
+        "description": "Tag: 問題分野 / グリッド (grid)"
+    },
+    "CPA Tag: math": {
+        "scope": "yaml",
+        "prefix": "math",
+        "body": [
+            "math"
+        ],
+        "description": "Tag: 問題分野 / 数学 (math)"
+    },
+    "CPA Tag: combinatorics": {
+        "scope": "yaml",
+        "prefix": "combinatorics",
+        "body": [
+            "combinatorics"
+        ],
+        "description": "Tag: 問題分野 / 数学 / 組み合わせの数 (combinatorics)"
+    },
+    "CPA Tag: modular-arithmetic": {
+        "scope": "yaml",
+        "prefix": "modular-arithmetic",
+        "body": [
+            "modular-arithmetic"
+        ],
+        "description": "Tag: 問題分野 / 数学 / 合同算術 (modular-arithmetic)"
+    },
+    "CPA Tag: geometry": {
+        "scope": "yaml",
+        "prefix": "geometry",
+        "body": [
+            "geometry"
+        ],
+        "description": "Tag: 問題分野 / 幾何 (geometry)"
+    },
+    "CPA Tag: lis": {
+        "scope": "yaml",
+        "prefix": "lis",
+        "body": [
+            "lis"
+        ],
+        "description": "Tag: 問題分野 / LIS (lis)"
+    },
+    "CPA Tag: interval": {
+        "scope": "yaml",
+        "prefix": "interval",
+        "body": [
+            "interval"
+        ],
+        "description": "Tag: 問題分野 / 区間 (interval)"
+    },
+    "CPA Tag: interval-scheduling": {
+        "scope": "yaml",
+        "prefix": "interval-scheduling",
+        "body": [
+            "interval-scheduling"
+        ],
+        "description": "Tag: 問題分野 / 区間 / 区間スケジュール問題 (interval-scheduling)"
+    },
+    "CPA Tag: string": {
+        "scope": "yaml",
+        "prefix": "string",
+        "body": [
+            "string"
+        ],
+        "description": "Tag: 問題分野 / 文字列 (string)"
+    },
+    "CPA Tag: bracket": {
+        "scope": "yaml",
+        "prefix": "bracket",
+        "body": [
+            "bracket"
+        ],
+        "description": "Tag: 問題分野 / 括弧 (bracket)"
+    },
+    "CPA Tag: simulation": {
+        "scope": "yaml",
+        "prefix": "simulation",
+        "body": [
+            "simulation"
+        ],
+        "description": "Tag: 問題分野 / シミュレーション (simulation)"
+    },
+    "CPA Tag: learning": {
+        "scope": "yaml",
+        "prefix": "learning",
+        "body": [
+            "learning"
+        ],
+        "description": "Tag: 学習・振り返り (learning)"
+    },
+    "CPA Tag: careless": {
+        "scope": "yaml",
+        "prefix": "careless",
+        "body": [
+            "careless"
+        ],
+        "description": "Tag: 学習・振り返り / うっかり (careless)"
+    },
+    "CPA Tag: assisted": {
+        "scope": "yaml",
+        "prefix": "assisted",
+        "body": [
+            "assisted"
+        ],
+        "description": "Tag: 学習・振り返り / 解説 (assisted)"
+    },
+    "CPA Tag: postponed": {
+        "scope": "yaml",
+        "prefix": "postponed",
+        "body": [
+            "postponed"
+        ],
+        "description": "Tag: 学習・振り返り / 後回し (postponed)"
+    },
+    "CPA Tag: review": {
+        "scope": "yaml",
+        "prefix": "review",
+        "body": [
+            "review"
+        ],
+        "description": "Tag: 学習・振り返り / 要復習 (review)"
+    },
+    "CPA Tag: library": {
+        "scope": "yaml",
+        "prefix": "library",
+        "body": [
+            "library"
+        ],
+        "description": "Tag: 学習・振り返り / ライブラリ化 (library)"
+    }
+}
