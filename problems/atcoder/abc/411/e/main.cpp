@@ -198,12 +198,47 @@ using ptd = Point<ld>;
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint998244353;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N; cin >> N;
+  vvi A(N, vi(6));
+  vi S;
+  rep(i, N)rep(j, 6){
+    cin >> A[i][j];
+    S.eb(A[i][j]);
+  }
+  sort(all(S));
+  S.erase(unique(all(S)), S.end());
+  int k = S.size();
 
+  vvi apd(k);
+  rep(i, N)rep(j, 6){
+    int id = lower_bound(all(S), A[i][j]) - S.begin();
+    apd[id].eb(i);
+  }
+
+  mint pi6 = 1;
+  rep(i, N)pi6 /= 6;
+
+  mint ans = S[k - 1], prod = 1;
+  vi cnt_le_S(N);
+  int cnt_zero = N;
+  rep(i, k - 1){
+    for(int x : apd[i]){
+      if(cnt_le_S[x])prod /= cnt_le_S[x];
+      else cnt_zero--;
+
+      cnt_le_S[x]++;
+      prod *= cnt_le_S[x];
+    }
+    if(cnt_zero)continue;
+    ans -= (mint)(S[i + 1] - S[i]) * (prod * pi6);
+  }
+  cout << ans.val();
   return;
 }
 

@@ -80,6 +80,27 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 //////////////////////////////////////////////////
 
 int main(){
+  int N, M; cin >> N >> M;
+  vvi G(N);
+  rep(i, M){
+    int x, y; cin >> x >> y; x--; y--;
+    G[x].emplace_back(y);
+  }
 
+  vi depth(N, -1);
+
+  auto get_depth = [&](auto get_depth, int v)->int{
+    if(depth[v] == -1){
+      int mx = 1;
+      for(int nv : G[v])chmax(mx, get_depth(get_depth, nv) + 1);
+      depth[v] = mx;
+      return mx;
+    }
+    else return depth[v];
+    };
+
+  int mx = 0;
+  rep(i, N)chmax(mx, get_depth(get_depth, i));
+  cout << mx - 1;
   return 0;
 }

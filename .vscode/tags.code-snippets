@@ -119,6 +119,14 @@
         ],
         "description": "Tag: アルゴリズム / ミニマックス法 (min-max)"
     },
+    "CPA Tag: prime-sieve": {
+        "scope": "yaml",
+        "prefix": "prime-sieve",
+        "body": [
+            "prime-sieve"
+        ],
+        "description": "Tag: アルゴリズム / 素数篩 (prime-sieve)"
+    },
     "CPA Tag: data-structure": {
         "scope": "yaml",
         "prefix": "data-structure",
@@ -286,6 +294,22 @@
             "modular-arithmetic"
         ],
         "description": "Tag: 問題分野 / 数学 / 合同算術 (modular-arithmetic)"
+    },
+    "CPA Tag: prime": {
+        "scope": "yaml",
+        "prefix": "prime",
+        "body": [
+            "prime"
+        ],
+        "description": "Tag: 問題分野 / 数学 / 素数 (prime)"
+    },
+    "CPA Tag: expected-value": {
+        "scope": "yaml",
+        "prefix": "expected-value",
+        "body": [
+            "expected-value"
+        ],
+        "description": "Tag: 問題分野 / 数学 / 期待値 (expected-value)"
     },
     "CPA Tag: geometry": {
         "scope": "yaml",

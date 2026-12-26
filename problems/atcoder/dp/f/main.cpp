@@ -74,12 +74,34 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
+#include <atcoder/string>
+using namespace atcoder;
 
 //////////////////////////////////////////////////
 
 int main(){
+  string s, t; cin >> s >> t;
 
+  vvi dp(s.size() + 1, vi(t.size() + 1));
+
+  rep(i, s.size()){
+    rep(j, t.size()){
+      dp[i + 1][j + 1] = max(dp[i][j + 1], dp[i + 1][j]);
+      if(s[i] == t[j])dp[i + 1][j + 1] = max(dp[i + 1][j + 1], dp[i][j] + 1);
+    }
+  }
+
+  int i = (int)s.size(), j = (int)t.size();
+  string ans = "";
+  while(i > 0 && j > 0){
+    if(dp[i][j] == dp[i - 1][j])i--;
+    else if(dp[i][j] == dp[i][j - 1])j--;
+    else{
+      ans += s[i - 1];
+      i--; j--;
+    }
+  }
+  reverse(all(ans));
+  cout << ans;
   return 0;
 }

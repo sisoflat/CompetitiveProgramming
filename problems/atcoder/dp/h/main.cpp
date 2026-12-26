@@ -74,12 +74,30 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
-
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint1000000007;
 //////////////////////////////////////////////////
 
 int main(){
+  int H, W; cin >> H >> W;
+  vvb Grid(H, vb(W));
+  rep(i, H){
+    string s; cin >> s;
+    rep(j, W)Grid[i][j] = s[j] == '#';
+  }
+  vvi pattern(H, vi(W, -1));
+
+  vpii move2 = {{1,0},{0,1}};
+  auto get_pattern = [&](auto get_pattern, pii pos)->int{
+    auto [r, c] = pos;
+    if(pattern[r][c] == -1){
+      for(auto [dr, dc] : move2){
+        int nr = r + dr, nc = c + dc;
+        if(Grid[nr][nc])
+      }
+    }
+    };
 
   return 0;
 }

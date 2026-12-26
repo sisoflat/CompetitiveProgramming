@@ -196,10 +196,39 @@ using pti = Point<int>;
 using ptll = Point<ll>;
 using ptd = Point<ld>;
 
+template<class T = ll>
+struct Frac{
+  T n, d;
+  Frac(T n = 0, T d = 1) : n(n), d(d){ normalize(); }
+  void normalize(){
+    if(d == 0){ throw invalid_argument("denominator is zero"); }
+    if(d < 0){ n = -n; d = -d; }
+    T g = gcd(n, d);
+    n /= g; d /= g;
+  }
+  Frac operator+(const Frac& rhs) const{ return Frac(n * rhs.d + rhs.n * d, d * rhs.d); }
+  Frac operator-(const Frac& rhs) const{ return Frac(n * rhs.d - rhs.n * d, d * rhs.d); }
+  Frac operator*(const Frac& rhs) const{ return Frac(n * rhs.n, d * rhs.d); }
+  Frac operator/(const Frac& rhs) const{ return Frac(n * rhs.d, d * rhs.n); }
+  Frac operator-() const{ return Frac(-n, d); }
+
+  Frac& operator+=(const Frac& rhs){ return *this = *this + rhs; }
+  Frac& operator-=(const Frac& rhs){ return *this = *this - rhs; }
+  Frac& operator*=(const Frac& rhs){ return *this = *this * rhs; }
+  Frac& operator/=(const Frac& rhs){ return *this = *this / rhs; }
+
+  bool operator==(const Frac& rhs) const{ return n == rhs.n && d == rhs.d; }
+  bool operator!=(const Frac& rhs) const{ return !(*this == rhs); }
+  bool operator<(const Frac& rhs) const{ return n * rhs.d < rhs.n * d; }
+  bool operator>(const Frac& rhs) const{ return rhs < *this; }
+  bool operator<=(const Frac& rhs) const{ return !(rhs < *this); }
+  bool operator>=(const Frac& rhs) const{ return !(*this < rhs); }
+};
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint998244353;
 
 //////////////////////////////////////////////////
 void solve(){

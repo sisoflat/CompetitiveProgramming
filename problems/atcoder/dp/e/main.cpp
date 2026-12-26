@@ -78,18 +78,25 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 //using namespace atcoder;
 
 //////////////////////////////////////////////////
-
 int main(){
   int N, W; cin >> N >> W;
   vi w(N), v(N);
   rep(i, N)cin >> w[i] >> v[i];
 
-  ll V = 0;
-  rep(i, N)V += v[i];
-  vvll dp(N + 1, vll(V + 1, infl));
-
-
-
+  int max_v = (1e3) * 100;
+  vi pre(max_v + 1, inf), dp(max_v + 1, inf);
+  pre[0] = 0;
+  rep(i, N){
+    rep(j, max_v + 1){
+      dp[j] = min(dp[j], pre[j]);
+      if(j + v[i] <= max_v && pre[j] + w[i] <= W)
+        dp[j + v[i]] = min(dp[j + v[i]], pre[j] + w[i]);
+    }
+    swap(pre, dp);
+  }
+  repr(i, max_v + 1)if(pre[i] != inf){
+    cout << i;
+    break;
+  }
   return 0;
 }
-

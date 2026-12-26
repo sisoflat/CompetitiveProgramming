@@ -60,6 +60,10 @@
                 "min-max":{
                     "name": "ミニマックス法",
                     "children":{}
+                },
+                "prime-sieve":{
+                    "name":"素数篩",
+                    "children":{}
                 }
             }
         },
@@ -146,6 +150,14 @@
                         },
                         "modular-arithmetic": {
                             "name": "合同算術",
+                            "children": {}
+                        },
+                        "prime": {
+                            "name": "素数",
+                            "children": {}
+                        },
+                        "expected-value": {
+                            "name": "期待値",
                             "children": {}
                         }
                     }
