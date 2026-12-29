@@ -80,6 +80,32 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 //////////////////////////////////////////////////
 
 int main(){
+  int N; cin >> N;
+  vi max_ijk(3);
+  rep(i, N){
+    int a; cin >> a; a--;
+    max_ijk[a]++;
+  }
+  using vld = vector<ld>;
+  using vvld = vector<vld>;
+  using vvvld = vector<vvld>;
+  vvvld dp(310, vvld(310, vld(310, -1)));
+  dp[0][0][0] = 0;
+
+  auto get_exp = [&](auto get_exp, int i, int j, int k)->ld{
+    if(dp[i][j][k] != -1) return dp[i][j][k];
+    else{
+      ld res = N;
+      if(0 < i)res += i * get_exp(get_exp, i - 1, j, k);
+      if(0 < j)res += j * get_exp(get_exp, i + 1, j - 1, k);
+      if(0 < k)res += k * get_exp(get_exp, i, j + 1, k - 1);
+      res /= (i + j + k);
+      dp[i][j][k] = res;
+      return res;
+    }
+    };
+
+  print_ld(get_exp(get_exp, max_ijk[0], max_ijk[1], max_ijk[2]), 16);
 
   return 0;
 }

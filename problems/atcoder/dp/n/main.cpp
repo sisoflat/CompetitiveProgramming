@@ -74,12 +74,29 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
+#include <atcoder/segtree>
+using namespace atcoder;
 
 //////////////////////////////////////////////////
 
 int main(){
+  int N; cin >> N;
+  vll A(N); rep(i, N) cin >> A[i];
+
+  vll S(N + 1); rep(i, N)S[i + 1] = S[i] + A[i];
+
+  vvll dp(N, vll(N + 1, infl));
+  rep(i, N)dp[i][i + 1] = A[i];
+
+  reps(ran, 2, N + 1){
+    rep(l, N - ran + 1){
+      int r = l + ran;
+      reps(k, l + 1, r)
+        dp[l][r] = min(dp[l][r], dp[l][k] + dp[k][r] + S[r] - S[l]);
+    }
+  }
+  ll ans = dp[0][N]; rep(i, N)ans -= A[i];
+  cout << ans;
 
   return 0;
 }

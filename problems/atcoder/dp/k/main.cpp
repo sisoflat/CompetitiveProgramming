@@ -80,6 +80,27 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 //////////////////////////////////////////////////
 
 int main(){
+  int N, K; cin >> N >> K;
+  vi A(N); rep(i, N)cin >> A[i];
 
+  vvi dp(2, vi(K + 1, -1));
+  auto judge = [&](auto judge, int turn, int rem)->bool{
+    if(dp[turn][rem] != -1)return dp[turn][rem] == 1;
+    else{
+      bool win = false;
+      rep(i, N){
+        if(rem - A[i] >= 0){
+          if(!judge(judge, (turn + 1) % 2, rem - A[i]))win = true;
+        }
+        else break;
+      }
+      int res = (win) ? 1 : 0;
+      dp[turn][rem] = res;
+      return res;
+    }
+    };
+
+  if(judge(judge, 0, K)) cout << "First";
+  else cout << "Second";
   return 0;
 }

@@ -224,7 +224,66 @@ struct Frac{
   bool operator<=(const Frac& rhs) const{ return !(rhs < *this); }
   bool operator>=(const Frac& rhs) const{ return !(*this < rhs); }
 };
+
+template <class T>
+struct Mat{
+  int h, w;
+  vector<vector<T>> a;
+
+  Matrix(int h, int w, T val = T{}) : h(h), w(w), a(h, vector<T>(w, val)){}
+  Matrix(const vector<vector<T>>& a) : h(a.size()), w(a.empty() ? 0 : a[0].size()), a(a){}
+
+  vector<T>& operator[](int i){ return a[i]; }
+  const vector<T>& operator[](int i) const{ return a[i]; }
+
+  static Matrix identity(int n){
+    Matrix res(n, n);
+    rep(i, n)res[i][i] = T(1);
+    return res;
+  }
+
+  Matrix operator+(const Matrix& B) const{
+    assert(h == B.h && w == B.w);
+    Matrix C(h, w);
+    rep(i, h)rep(j, w)C[i][j] = a[i][j] + B[i][j];
+    return C;
+  }
+
+  Matrix operator-(const Matrix& B) const{
+    assert(h == B.h && w == B.w);
+    Matrix C(h, w);
+    rep(i, h)rep(j, w)C[i][j] = a[i][j] - B[i][j];
+    return C;
+  }
+
+  Matrix operator*(const Matrix& B) const{
+    assert(w == B.h);
+    Matrix C(h, B.w);
+    rep(i, h)rep(k, w)rep(j, B.w)C[i][j] += a[i][k] * B[k][j];
+    return C;
+  }
+
+  Matrix pow(long long k) const{
+    assert(h == w && k >= 0);
+    Matrix A = *this;
+    Matrix res = identity(h);
+    while(k > 0){
+      if(k & 1) res = res * A;
+      A = A * A;
+      k >>= 1;
+    }
+    return res;
+  }
+
+  Matrix transpose() const{
+    Matrix res(w, h);
+    rep(i, h)rep(j, w)res[j][i] = a[i][j];
+    return res;
+  }
+};
+
 #pragma endregion Template
+
 
 #include <atcoder/modint>
 using namespace atcoder;

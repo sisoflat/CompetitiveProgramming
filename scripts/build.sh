@@ -61,6 +61,7 @@ echo "[BUILD] $SOURCE"
     -Winvalid-pch \
     -I "$ROOT/third_party/ac-library" \
     "$SOURCE" \
+    -I "/usr/include/eigen3" \
     -o "$OUTPUT"
 
 echo "[SUCCESS] $OUTPUT"

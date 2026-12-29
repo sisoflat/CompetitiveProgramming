@@ -74,12 +74,81 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
-
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint1000000007;
 //////////////////////////////////////////////////
 
+template <class T>
+struct Mat{
+  int h, w;
+  vector<vector<T>> a;
+
+  Mat(int h, int w, T val = T{}) : h(h), w(w), a(h, vector<T>(w, val)){}
+  Mat(const vector<vector<T>>& a) : h(a.size()), w(a.empty() ? 0 : a[0].size()), a(a){}
+  Mat(int n, T val = T{}) : h(n), w(n), a(n, vector<T>(n, val)){}
+
+  vector<T>& operator[](int i){ return a[i]; }
+  const vector<T>& operator[](int i) const{ return a[i]; }
+
+  static Mat identity(int n){
+    Mat res(n, n);
+    rep(i, n)res[i][i] = T(1);
+    return res;
+  }
+
+  Mat operator+(const Mat& B) const{
+    assert(h == B.h && w == B.w);
+    Mat C(h, w);
+    rep(i, h)rep(j, w)C[i][j] = a[i][j] + B[i][j];
+    return C;
+  }
+
+  Mat operator-(const Mat& B) const{
+    assert(h == B.h && w == B.w);
+    Mat C(h, w);
+    rep(i, h)rep(j, w)C[i][j] = a[i][j] - B[i][j];
+    return C;
+  }
+
+  Mat operator*(const Mat& B) const{
+    assert(w == B.h);
+    Mat C(h, B.w);
+    rep(i, h)rep(k, w)rep(j, B.w)C[i][j] += a[i][k] * B[k][j];
+    return C;
+  }
+
+  Mat pow(long long k) const{
+    assert(h == w && k >= 0);
+    Mat A = *this;
+    Mat res = identity(h);
+    while(k > 0){
+      if(k & 1) res = res * A;
+      A = A * A;
+      k >>= 1;
+    }
+    return res;
+  }
+
+  Mat transpose() const{
+    Mat res(w, h);
+    rep(i, h)rep(j, w)res[j][i] = a[i][j];
+    return res;
+  }
+};
+
 int main(){
+  ll N, K; cin >> N >> K;
+  vvi adj(N, vi(N));
+  rep(i, N)rep(j, N)cin >> adj[i][j];
+
+  Mat<mint> mat(N);
+  rep(i, N)rep(j, N)mat[i][j] = adj[i][j];
+
+  Mat res = mat.pow(K);
+  mint ans = 0;
+  rep(i, N)rep(j, N)ans += res[i][j];
+  cout << ans.val();
 
   return 0;
 }

@@ -74,12 +74,34 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
-
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint1000000007;
 //////////////////////////////////////////////////
 
 int main(){
+  int N; cin >> N;
+  vvb adj(N, vb(N));
+  rep(i, N)rep(j, N){
+    int a; cin >> a;
+    adj[i][j] = (a == 1) ? true : false;
+  }
+  vector<mint> dp(1 << N);
+  rep(k, N)dp[1 << k] = (adj[N - 1][k]) ? 1 : 0;
+
+  reps(i, 2, N + 1){
+    rep(j, 1 << N){
+      if(popcount((unsigned)j) != i)continue;
+
+      int pos = 0;
+      rep(k, i){
+        while(((j >> pos) & 1) == 0)pos++;
+        if(adj[N - i][pos]) dp[j] += dp[j - (1 << pos)];
+        pos++;
+      }
+    }
+  }
+  cout << dp[(1 << N) - 1].val();
 
   return 0;
 }

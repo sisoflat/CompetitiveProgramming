@@ -80,6 +80,31 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 //////////////////////////////////////////////////
 
 int main(){
+  int N; cin >> N;
+  vi A(N); rep(i, N)cin >> A[i];
 
+  vvll dp(N + 1, vll(N + 1, -1));
+
+  auto is_first = [&](int n){return N % 2 == n % 2; };
+
+  auto get_score = [&](auto get_score, int l, int r) -> ll{
+    if(dp[l][r] != -1)return dp[l][r];
+    else{
+      if(l == r){
+        dp[l][r] == 0;
+        return 0;
+      }
+      if(is_first(r - l)){
+        dp[l][r] = max(get_score(get_score, l + 1, r) + A[l], get_score(get_score, l, r - 1) + A[r - 1]);
+        return dp[l][r];
+      }
+      else{
+        dp[l][r] = min(get_score(get_score, l + 1, r) - A[l], get_score(get_score, l, r - 1) - A[r - 1]);
+        return dp[l][r];
+      }
+    }
+    };
+
+  cout << get_score(get_score, 0, N);
   return 0;
 }

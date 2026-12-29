@@ -74,12 +74,39 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
-
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint1000000007;
+using vmi = vector<mint>;
+using vvmi = vector<vmi>;
 //////////////////////////////////////////////////
 
 int main(){
+  int N; cin >> N;
+  vvi G(N);
+  rep(i, N - 1){
+    int x, y; cin >> x >> y; x--; y--;
+    G[x].emplace_back(y); G[y].emplace_back(x);
+  }
 
+  vvmi dp(N, vmi(2, 1));
+  vb fl(N);
+
+  auto ways = [&](auto ways, int v, int p, int isb)->mint{
+    if(fl[v])return dp[v][isb];
+    else{
+      bool is_leaf = true;
+      for(int nv : G[v]){
+        if(nv == p)continue;
+        is_leaf = false;
+        dp[v][0] *= ways(ways, nv, v, 0) + ways(ways, nv, v, 1);
+        dp[v][1] *= ways(ways, nv, v, 0);
+      }
+      fl[v] = true;
+      return dp[v][isb];
+    }
+    };
+
+  cout << (ways(ways, 0, -1, 0) + ways(ways, 0, -1, 1)).val();
   return 0;
 }

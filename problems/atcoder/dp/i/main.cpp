@@ -234,7 +234,20 @@ using mint = modint998244353;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N; cin >> N;
+  vector<ld> P(N); rep(i, N)cin >> P[i];
 
+  vector<vector<ld>> dp(N + 1, vector<ld>(N + 1, 0));
+  dp[0][0] = 1;
+  rep(i, N){
+    rep(j, i + 1){
+      dp[i + 1][j + 1] += dp[i][j] * P[i];
+      dp[i + 1][j] += dp[i][j] * (1 - P[i]);
+    }
+  }
+  ld ans = 0;
+  reps(i, (N + 1) / 2, N + 1)ans += dp[N][i];
+  print_ld(ans, 16);
   return;
 }
 

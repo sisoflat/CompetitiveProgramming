@@ -92,12 +92,21 @@ int main(){
   auto get_pattern = [&](auto get_pattern, pii pos)->int{
     auto [r, c] = pos;
     if(pattern[r][c] == -1){
+      if(r == H - 1 && c == W - 1) return 1;
+
+      mint sum = 0;
       for(auto [dr, dc] : move2){
         int nr = r + dr, nc = c + dc;
-        if(Grid[nr][nc])
+        if(isout(Grid, nr, nc))continue;
+        if(Grid[nr][nc])continue;
+        sum += get_pattern(get_pattern, {nr,nc});
       }
+      pattern[r][c] = sum.val();
+      return sum.val();
     }
+    else return pattern[r][c];
     };
 
+  cout << get_pattern(get_pattern, {0,0});
   return 0;
 }
