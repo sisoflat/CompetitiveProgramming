@@ -74,9 +74,9 @@ inline vi mkidx(int n){ vi idx(n); iota(all(idx), 0); return idx; };
 
 #pragma endregion Template
 
-//#include <atcoder/all>
-//using namespace atcoder;
-
+#include <atcoder/modint>
+using namespace atcoder;
+using mint = modint1000000007;
 //////////////////////////////////////////////////
 
 int main(){

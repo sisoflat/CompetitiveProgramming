@@ -230,43 +230,44 @@ struct Mat{
   int h, w;
   vector<vector<T>> a;
 
-  Matrix(int h, int w, T val = T{}) : h(h), w(w), a(h, vector<T>(w, val)){}
-  Matrix(const vector<vector<T>>& a) : h(a.size()), w(a.empty() ? 0 : a[0].size()), a(a){}
+  Mat(int h, int w, T val = T{}) : h(h), w(w), a(h, vector<T>(w, val)){}
+  Mat(const vector<vector<T>>& a) : h(a.size()), w(a.empty() ? 0 : a[0].size()), a(a){}
+  Mat(int n, T val = T{}) : h(n), w(n), a(n, vector<T>(n, val)){}
 
   vector<T>& operator[](int i){ return a[i]; }
   const vector<T>& operator[](int i) const{ return a[i]; }
 
-  static Matrix identity(int n){
-    Matrix res(n, n);
+  static Mat identity(int n){
+    Mat res(n, n);
     rep(i, n)res[i][i] = T(1);
     return res;
   }
 
-  Matrix operator+(const Matrix& B) const{
+  Mat operator+(const Mat& B) const{
     assert(h == B.h && w == B.w);
-    Matrix C(h, w);
+    Mat C(h, w);
     rep(i, h)rep(j, w)C[i][j] = a[i][j] + B[i][j];
     return C;
   }
 
-  Matrix operator-(const Matrix& B) const{
+  Mat operator-(const Mat& B) const{
     assert(h == B.h && w == B.w);
-    Matrix C(h, w);
+    Mat C(h, w);
     rep(i, h)rep(j, w)C[i][j] = a[i][j] - B[i][j];
     return C;
   }
 
-  Matrix operator*(const Matrix& B) const{
+  Mat operator*(const Mat& B) const{
     assert(w == B.h);
-    Matrix C(h, B.w);
+    Mat C(h, B.w);
     rep(i, h)rep(k, w)rep(j, B.w)C[i][j] += a[i][k] * B[k][j];
     return C;
   }
 
-  Matrix pow(long long k) const{
+  Mat pow(long long k) const{
     assert(h == w && k >= 0);
-    Matrix A = *this;
-    Matrix res = identity(h);
+    Mat A = *this;
+    Mat res = identity(h);
     while(k > 0){
       if(k & 1) res = res * A;
       A = A * A;
@@ -275,15 +276,14 @@ struct Mat{
     return res;
   }
 
-  Matrix transpose() const{
-    Matrix res(w, h);
+  Mat transpose() const{
+    Mat res(w, h);
     rep(i, h)rep(j, w)res[j][i] = a[i][j];
     return res;
   }
 };
 
 #pragma endregion Template
-
 
 #include <atcoder/modint>
 using namespace atcoder;

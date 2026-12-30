@@ -203,7 +203,33 @@ using ptd = Point<ld>;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N, H, M; cin >> N >> H >> M;
+  vi A(N), B(N);
 
+  rep(i, N)cin >> A[i] >> B[i];
+
+  vvi dp(N + 1, vi(H + 1, inf));
+  dp[0][0] = 0;
+
+  int ans = N;
+  rep(i, N){
+    bool ok = false;
+    rep(j, H + 1){
+      if(dp[i][j] + B[i] <= M){
+        dp[i + 1][j] = dp[i][j] + B[i];
+        ok = true;
+      }
+      if(j - A[i] >= 0 && dp[i][j - A[i]] < inf){
+        dp[i + 1][j] = min(dp[i + 1][j], dp[i][j - A[i]]);
+        ok = true;
+      }
+    }
+    if(!ok){
+      ans = i;
+      break;
+    }
+  }
+  cout << ans;
   return;
 }
 
