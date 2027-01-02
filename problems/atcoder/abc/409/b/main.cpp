@@ -291,7 +291,16 @@ using mint = modint998244353;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N; cin >> N;
+  vi A(N); rep(i, N)cin >> A[i];
 
+  vi cnt(N + 1);
+  rep(i, N + 1)rep(j, N)
+    if(i <= A[j])cnt[i]++;
+
+  int ans = 0;
+  rep(i, cnt.size())if(i <= cnt[i])ans = i;
+  cout << ans;
   return;
 }
 

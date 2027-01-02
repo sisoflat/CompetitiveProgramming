@@ -291,11 +291,82 @@ using mint = modint998244353;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N; cin >> N;
+  vll x(N); rep(i, N)cin >> x[i];
+  vector<vpii> G(N);
+  rep(i, N - 1){
+    int u, v, w; cin >> u >> v >> w; u--; v--;
+    G[u].eb(v, w); G[v].eb(u, w);
+  }
 
+  vi dist(N, -1); dist[0] = 0;
+  vi par(N);
+
+  auto dfs = [&](auto dfs, int v, int p)->void{
+    for(auto [nv, nc] : G[v]){
+      if(nv == p)continue;
+      if(dist[nv] != -1)continue;
+      dist[nv] = dist[v] + 1;
+      par[nv] = v;
+      dfs(dfs, nv, v);
+    }
+    };
+  dfs(dfs, 0, -1);
+  int v1 = max_element(all(dist)) - dist.begin();
+
+  fill(all(dist), -1); dist[v1] = 0;
+  fill(all(par), -1);
+  dfs(dfs, v1, -1);
+  int v2 = max_element(all(dist)) - dist.begin();
+
+  vi path;
+  while(v2 != -1){
+    path.eb(v2);
+    v2 = par[v2];
+  }
+  int mid = path[path.size() / 2];
+
+  ll ans = 0;
+  fill(all(dist), -1); dist[mid] = 0;
+  auto dfs2 = [&](auto dfs2, int v, int p, ll c)->void{
+    for(auto [nv, nc] : G[v]){
+      if(nv == p)continue;
+      if(dist[nv] != -1)continue;
+      dfs2(dfs2, nv, v, nc);
+    }
+    if(p == -1)return;
+    ans += c * abs(x[v]);
+    x[p] += x[v]; x[v] = 0;
+    };
+
+  dfs2(dfs2, mid, -1, 0);
+  cout << ans;
+  return;
+}
+void solve2(){
+  int N; cin >> N;
+  vll x(N); rep(i, N)cin >> x[i];
+  vector<vpii> G(N);
+  rep(i, N - 1){
+    int u, v, w; cin >> u >> v >> w; u--; v--;
+    G[u].eb(v, w); G[v].eb(u, w);
+  }
+
+  ll ans = 0;
+  auto dfs = [&](auto dfs, int v, int p)->void{
+    for(auto [nv, c] : G[v]){
+      if(nv == p) continue;
+      dfs(dfs, nv, v);
+      ans += (ll)c * abs(x[nv]);
+      x[v] += x[nv];
+    }
+    };
+  dfs(dfs, 0, -1);
+  cout << ans;
   return;
 }
 
 int main(){
-  solve();
+  solve2();
   return 0;
 }

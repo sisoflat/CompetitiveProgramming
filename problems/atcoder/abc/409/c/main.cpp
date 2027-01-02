@@ -291,6 +291,28 @@ using mint = modint998244353;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N, L; cin >> N >> L;
+  vi d(N - 1); rep(i, N - 1)cin >> d[i];
+  if(L % 3 != 0){
+    cout << 0;
+    return;
+  }
+
+  vll dist(N);
+  rep(i, N - 1) dist[i + 1] = (dist[i] + d[i]) % L;
+
+  map<ll, vi> mp;
+  rep(i, N)mp[dist[i]].eb(i);
+
+  ll ans = 0;
+  rep(a, N){
+    if(L / 3 <= dist[a])continue;
+    if(mp.contains(dist[a] + L / 3) &&
+      mp.contains(dist[a] + 2 * L / 3)){
+      ans += mp[dist[a] + L / 3].size() * mp[dist[a] + 2 * L / 3].size();
+    }
+  }
+  cout << ans;
 
   return;
 }

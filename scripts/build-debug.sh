@@ -60,6 +60,7 @@ echo "[DEBUG BUILD] $SOURCE"
     -g3 \
     -fno-omit-frame-pointer \
     -fsanitize=address,undefined \
+    -H \
     -I "$ROOT/.cache/pch/debug" \
     -Winvalid-pch \
     -I "$ROOT/third_party/ac-library" \

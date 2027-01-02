@@ -291,11 +291,38 @@ using mint = modint998244353;
 
 //////////////////////////////////////////////////
 void solve(){
+  int N; cin >> N;
+  string S; cin >> S;
+
+  if(N == 1){
+    cout << S << el;
+    return;
+  }
+
+  int l = 0;
+  for(; l < N - 1; l++)
+    if(S[l] > S[l + 1])break;
+
+  if(l == N - 1){
+    cout << S << el;
+    return;
+  }
+
+  int r = l + 1;
+  for(; r < N - 1; r++)
+    if(S[l] < S[r + 1])break;
+
+  rep(i, l)cout << S[i];
+  reps(i, l + 1, r + 1)cout << S[i];
+  cout << S[l];
+  reps(i, r + 1, N)cout << S[i];
+  cout << el;
 
   return;
 }
 
 int main(){
-  solve();
+  int T; cin >> T;
+  rep(i, T)solve();
   return 0;
 }
